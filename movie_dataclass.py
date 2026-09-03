@@ -2,7 +2,7 @@ from dataclasses import dataclass, field
 from enum import IntEnum
 
 
-# Fsk (Freiwillige Selbstkontrolle der Filmwirtschaft) / Voluntary Self-Regulation of the Film Industry
+# Fsk (Freiwillige Selbstkontrolle der Filmwirtschaft) / Voluntary Self-Regulation of the Film Industry)
 class Fsk(IntEnum):
     ab0 = 0     # without age restriction
     ab6 = 6
