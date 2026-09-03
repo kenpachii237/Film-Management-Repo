@@ -1,4 +1,0 @@
-Hello World!
-nicht mehr untracked
-
-Strg + S = Speichern
